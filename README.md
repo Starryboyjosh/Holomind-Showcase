@@ -48,7 +48,7 @@ The excerpt covers the system overview, main interface, voice/text interaction a
 
 ## Character and animation
 
-<table><tr><td width="44%"><img src="assets/portfolio-pixel-art.gif" width="100%" alt="Existing HoloMind pixel-art portfolio animation"></td><td><strong>Holo — the character</strong><br><br>The Blender animation library was designed to give Holo distinct conversational and presentation gestures. The existing pixel-art portfolio animation is shown here; it is not a render of the original rig.</td></tr></table>
+<table><tr><td width="32%" align="center"><img src="assets/holomind-thinking.webp" width="150" alt="Original HoloMind 3D character performing the Thinking gesture"><br><sub>Think · original 3D character render</sub></td><td><strong>Holo — the character</strong><br><br>The original blue-and-gold character performs a thoughtful gesture and returns to a neutral pose. The preview is a looping, compressed animation derived from the original project footage, not an AI-generated recreation.<br><br>The Blender animation library was designed to give Holo distinct conversational and presentation gestures.</td></tr></table>
 
 <details open><summary><strong>Explore the ten documented character clips</strong></summary>
 
@@ -67,7 +67,7 @@ The excerpt covers the system overview, main interface, voice/text interaction a
 
 </details>
 
-The animation documentation records ten 1080 × 1080 WebM renders with alpha and a shared animation-curve structure. It also describes loop-closure and collision checks. The original rig and rendered clips were stored outside Git; those assets are not included or simulated in this showcase.
+The animation documentation records ten 1080 × 1080 WebM renders with alpha and a shared animation-curve structure. It also describes loop-closure and collision checks. The original rig and complete render library were stored outside Git. This showcase includes a preview of the Thinking gesture from original project footage; the other nine clips are documented but not reproduced.
 
 ## Architecture
 

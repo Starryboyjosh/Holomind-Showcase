@@ -13,7 +13,7 @@ OpenCV and YOLOE support camera analysis and open-vocabulary visual references. 
 The software uses a controller for three holographic fan units. The physical output uses prerecorded MP4/JPG media, not a live 3D rendering engine. Transport delivery is not proof of synchronized visual playback. The September 2, 2026 source review reported software tests and build success but also outstanding hardware calibration and real-device checks; this is historical documentation, not a new verification of the hardware.
 
 ## Character pipeline
-The Blender documentation describes ten named animation actions, shared animation curves, transparent 1080 × 1080 WebM renders, and verification of loop closure and mesh intersections. The source project excludes the original rig and renders from version control. Only the documented catalogue and existing portfolio pixel-art animation appear here.
+The Blender documentation describes ten named animation actions, shared animation curves, transparent 1080 × 1080 WebM renders, and verification of loop closure and mesh intersections. The source project excludes the original rig and renders from version control. This showcase includes the documented catalogue and a compressed animated preview of the original 3D Thinking gesture, derived from project footage. The original rig and complete render library remain private.
 
 ## Design
 HoloMind-WEB uses Montserrat, cream (#F5EFEC), orange (#FF7208), deep orange (#CC5E15), navy (#2E3A70) and ink (#0C0C0C). Rounded surfaces, mesh gradients and state-dependent orb animations define the interface. The included frontend examples and design references come from the original repository; generated explanatory SVGs use system-font fallbacks.
