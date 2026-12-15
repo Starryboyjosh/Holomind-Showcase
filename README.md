@@ -1,6 +1,5 @@
 <p align="center"><img src="assets/hero.svg" alt="HoloMind — Tu futuro inicia con nosotros" width="100%"></p>
-<p align="center"><img src="assets/unev-logo.png" alt="UNEV — Instituto Universitario de Educación Virtual" width="230"></p>
-<p align="center"><strong>AI-powered holographic assistant</strong><br>ITEE · Expotech 2026 · Honduras</p>
+<p align="center"><strong>AI-powered holographic assistant</strong><br>Powered by UNEV · ITEE · Expotech 2026 · Honduras</p>
 <p align="center"><a href="#the-experience">Experience</a> · <a href="#interface-gallery">Interface</a> · <a href="#integrated-manual">Integrated manual</a> · <a href="#character-and-animation">Character</a> · <a href="#architecture">Architecture</a></p>
 
 ---
